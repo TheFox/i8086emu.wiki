@@ -1,0 +1,14 @@
+{
+	"folders":[
+		{
+			"path": ".",
+			"name": "i8086emu_Wiki",
+			"folder_exclude_patterns": [ ],
+			"file_exclude_patterns": [ ]
+		}
+	],
+	"settings": {
+		"tab_size": 4,
+		"translate_tabs_to_spaces": false
+	}
+}
